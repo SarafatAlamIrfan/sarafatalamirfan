@@ -15,10 +15,10 @@
 
 <div align="left">
 
-- 💻 **E-Learning Coordinator** @ Utsho Academic & Exam Care *(Oct 2025 - Present)*
 - 🤖 **Vice President (External)** @ East West University Robotics Club *(Sept 2026 - Present)*
   - *Previously Associate Executive Coordinator (Jan 2025 - Sept 2026)*
   - *Previously General Member (June 2023 - Dec 2024)*
+- 💻 **E-Learning Coordinator** @ Utsho Academic & Exam Care *(Oct 2025 - Jun 2026)*
 - 📱 **Marketing and Social Media Manager** @ Udanto Academy *(2023 - 2024)*
 - 🎓 **Campus Ambassador** @ Bondi Pathshala *(2021 - 2022)*
 
